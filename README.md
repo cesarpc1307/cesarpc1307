@@ -8,5 +8,5 @@
 
 ---
 ### 🔗 Identidad Académica y Redes
-* 🟢 **ORCID:** [0000-0001-9347-0789](https://orcid.org)
-* 💼 **LinkedIn:** [in/cesarpineda1307](https://linkedin.com)
+* 🟢 **ORCID:** [0000-0001-9347-0789](https://orcid.org/0000-0001-9347-0789)
+* 💼 **LinkedIn:** [linkedin.com/in/cesarpineda1307](https://www.linkedin.com/in/cesarpineda1307/)
