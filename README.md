@@ -8,5 +8,5 @@
 
 ---
 ### 🔗 Identidad Académica y Redes
-[![ORCID](https://shields.io)](https://orcid.org/0000-0001-9347-0789)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/cesarpineda1307/)
+* 🟢 **ORCID:** [0000-0001-9347-0789](https://orcid.org)
+* 💼 **LinkedIn:** [in/cesarpineda1307](https://linkedin.com)
